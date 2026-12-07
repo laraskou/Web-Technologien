@@ -3,7 +3,7 @@ h1{
     color: chocolate;
 }
 
-h1, h2, h3, p, a, li, ul{
+h1, h2, h3, p, a, li, ul, label {
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 

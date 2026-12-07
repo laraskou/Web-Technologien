@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <title>Study planner</title>
+    <link rel="icon" type="image/jpg" href="assets/img/icon.jpg">
+    <link rel="stylesheet" type="text/css" href="assets/css/styles.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/form.css">
+  </head>
+  <body>
+    <a><img src="assets/img/logo.jpg" alt="logo" height="150" width="150"></a>
+    <header><h1>Study planner</h1></header>
+    <nav>
+      <a href="index.html">Startseite</a>
+      <a href="plan.html">Semesterpläne</a> 
+      <a href="kurs.html">Kurse</a>
+      <a href="plan-neu-schritt1.html">Neuer Semesterplan</a>
+    </nav>
+
+    <main>
+      <h2>Neuen Semesterplan anlegen</h2>
+
+      <form action="index.html" method="post">
+        <fieldset>
+          <legend class="infos">Basisdaten</legend>
+
+          <p><span class="infos"> Studiengang:</span> Informatik - VR Data Science (StPO 2026)</p>
+
+          <p>
+            <label for="name" class="infos">Name:</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              required
+              maxlength="150"
+              pattern="[a-zA-Z0-9\-]+"
+              placeholder="z. B. PI-Plan-WiSe26"
+              title="Ein Wort aus Buchstaben (a-z, A-Z), Ziffern und Bindestrichen, ohne Leerzeichen, maximal 150 Zeichen" ><span></span>
+          </p>
+        </fieldset> <br>
+        
+        <fieldset> 
+          <legend class="infos">Semester</legend>
+          <br>
+          <label for="name" class="infos">Semester:</label>  
+          <input type="radio" id="winter" name="semester" value="Wintersemester" checked>
+          <label for="winter">Wintersemester</label> 
+          <input type="radio" id="sommer" name="semester" value="Sommersemester">
+          <label for="sommer">Sommersemester</label>
+          </select><br><br>
+          <label for="jahr" class="infos">Jahr:</label>
+          <input
+            type="number"
+            id="jahr"
+            name="jahr"
+            required
+            min="1900"
+            max="2099"
+            step="1"
+            value="2026"
+            placeholder="z. B. 2026"><span></span>
+            <br><br>
+        </fieldset><br>
+
+        <fieldset>
+          <legend class="infos">Kurse</legend>
+          <p>
+            <input type="checkbox" id="kurs-eprog" name="kurse" value="eprog">
+            <label for="kurs-eprog" class="infos">
+              Einführung in die Programmierung (V, Montag, 7.-8. Stunde)
+            </label>
+
+            <br>
+
+            <input type="checkbox" id="kurs-aup" name="kurse" value="aup">
+          <label for="kurs-aup" class="infos">
+            Algorithmen und Programmierung (V, Montag, 9.-10. Stunde)
+          </label>
+
+          <br>
+
+          <input type="checkbox" id="kurs-rub1" name="kurse" value="rub1">
+          <label for="kurs-rub1" class="infos">
+            Rechnerstrukturen und Betriebssysteme 1 (V, Dienstag, 1.-2. Stunde)
+          </label>
+
+          <br>
+
+          <input
+            type="checkbox"
+            id="kurs-inf-mathe1"
+            name="kurse"
+            value="inf-mathe1">
+          <label for="kurs-inf-mathe1" class="infos">
+            Mathematik für Informatik 1 (V, Dienstag, 3.-4. Stunde)
+          </label>
+          
+          <br>
+
+          <input type="checkbox" id="kurs-ti" name="kurse" value="ti">
+          <label for="kurs-ti" class="infos">
+            Theoretische Informatik (V, Mittwoch, 7.-8. Stunde)
+          </label>
+
+          <br>
+
+          <input
+            type="checkbox"
+            id="kurs-it-infra"
+            name="kurse"
+            value="it-infra">
+          <label for="kurs-it-infra" class="infos">
+            IT-Infrastruktur (V, Donnerstag, 3.-4. Stunde)
+          </label>
+        </fieldset>
+          
+        <br>
+        <button type="submit">Semesterplan anlegen</button>
+      </form>
+      <br><br>
+      <aside>
+        <h2>Aktuelle Meldungen</h2>
+        <ul>
+          <li>
+            05.11.2026: Am Dienstag, 10.11.2026 findet die
+            Informationsveranstaltung zum Praxissemester für Studierende der
+            Wirtschafts- und Medizininformatik im Raum A.E.03 von 13:35 bis
+            14:15 Uhr statt.
+          </li>
+          <li>
+            04.11.2026: Beginn der Prüfungsanmeldephase: ab sofort können Sie
+            sich für die Prüfungen des aktuellen Semestersanmelden. Bitte
+            beachten Sie, dass die Anmeldung nur bis 07.12.2026 möglich ist.
+          </li>
+          <li>
+            15.10.2026: Die Vorlesung zu <q>Einführung in die Programmierung</q>
+            findet am kommenden Montag krankeitsbedingt nicht statt.
+          </li>
+        </ul>
+      </aside>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Study planner. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
