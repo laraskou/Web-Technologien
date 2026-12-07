@@ -1,0 +1,29 @@
+h1{
+    font-family: fantasy;
+    color: chocolate;
+}
+
+h1, h2, h3, p, a, li, ul, label {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+h2,h3 {
+    color: maroon;
+}
+
+nav{
+    background: radial-gradient(ellipse, yellow 20%, rgb(236, 185, 90) 50%, rgb(210, 191, 191) 80%);
+}
+
+nav a{
+    text-decoration: none;
+    line-height: 1.5em;
+}
+
+aside{
+    background-color: aliceblue;
+}
+
+.infos{
+    font-weight: 900
+}
