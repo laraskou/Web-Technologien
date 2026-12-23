@@ -1,0 +1,18 @@
+body {
+  display: grid;
+
+  grid-template-columns: 3fr 1fr;
+  grid-template-rows: auto auto 1fr auto; 
+  gap: 15px;
+  grid-template-areas:
+    "kopf kopf"
+    "nav  nav"
+    "main aside"
+    "fuss fuss";    
+}
+
+header { grid-area: kopf; }
+nav    { grid-area: nav; }
+main   { grid-area: main; }
+aside  { grid-area: aside; }
+footer { grid-area: fuss; }

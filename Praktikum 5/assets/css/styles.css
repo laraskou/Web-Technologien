@@ -18,6 +18,14 @@ header {
   margin-bottom: 20px;
 }
 
+nav{
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+}
+
 nav a {
   display: inline-block;
   background: radial-gradient(ellipse, yellow 20%, rgb(248, 204, 123) 50%, rgb(194, 136, 56) 80%);
@@ -25,6 +33,7 @@ nav a {
   text-decoration: none;
   padding: 8px 14px;
   margin-right: 8px;
+  margin-bottom: 8px;
 }
 
 nav a:hover {
@@ -61,4 +70,9 @@ aside {
 
 .kurstabelle tbody tr:nth-child(even) {
   background-color: #ffebdd;
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
 }

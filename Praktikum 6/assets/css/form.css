@@ -1,0 +1,52 @@
+input:required {
+  border-width: 3px;
+  border-style: solid;
+  border-right-width: 0;
+  border-bottom-width: 0;
+  border-radius: 10px;
+  padding: 5px;
+  margin-bottom: 10px;
+}
+
+input:required:valid {
+  border-color: green;
+}
+
+input:required:invalid {
+  border-color: rgb(213, 3, 3);
+}
+
+input:focus {
+  background-color: #95e9c2; 
+}
+
+button[type="submit"]{
+  background-color: #d96b27; 
+  color: white;            
+  border: none;              
+  border-radius: 8px;        
+  padding: 8px 16px;         
+  cursor: pointer;
+}
+
+input:required + span::after {
+  content: " (erforderlich)";
+  color: #373535;
+}
+
+fieldset legend {
+  background-color: #0e92b0; 
+  color: white; 
+  border-radius: 8px; 
+  padding: 4px 10px; 
+  text-transform: uppercase;
+}
+
+fieldset {
+  border: 2px solid #c56f3a;
+  border-right-width: 0;
+  border-bottom-width: 0;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
