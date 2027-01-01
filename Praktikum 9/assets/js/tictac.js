@@ -1,0 +1,15 @@
+let ausgabe = [];
+
+for (let i = 1; i <= 100; i++) {
+  if (i % 3 === 0 && i % 5 === 0) {
+    ausgabe.push("TicTac");
+  } else if (i % 3 === 0) {
+    ausgabe.push("Tic");
+  } else if (i % 5 === 0) {
+    ausgabe.push("Tac");
+  } else {
+    ausgabe.push(i);
+  }
+}
+
+console.log(ausgabe.join(" "));
